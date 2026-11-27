@@ -11,7 +11,7 @@ export const campaign = {
    * Ex.: "https://chat.whatsapp.com/XXXXXXXXXXXXXXX"
    * Enquanto estiver vazio, o botão não leva a nenhum destino.
    */
-  vipGroupUrl: "",
+  vipGroupUrl: "https://chat.whatsapp.com/JzQ8E0T3Qm3InNVqMyhBoa?s=cl&p=a&iam=2",
 
   /** Endereço público da página (usado nas prévias de compartilhamento). */
   siteUrl: "",
